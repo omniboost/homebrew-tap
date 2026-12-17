@@ -1,8 +1,8 @@
 class TempoTracker < Formula
   desc "Menu bar app that tracks your time per Jira ticket and sends it to Tempo"
   homepage "https://github.com/omniboost/tempo-tracker"
-  url "https://github.com/omniboost/tempo-tracker/archive/refs/tags/v0.3.1.tar.gz"
-  sha256 "34e3058e2140abe8ff0020055b1f671e2bdbcc2648e6aa031786a147695e12dc"
+  url "https://github.com/omniboost/tempo-tracker/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "af3112eb53a92a59bde5aaf1edad160d3bbe596acdb69a67353807d922bc05cb"
   license "MIT"
 
   livecheck do
